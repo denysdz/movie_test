@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "overview": "A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO.",
+    "poster_url": "https://via.placeholder.com/300x450?text=Inception",
+    "release_year": 2010
+  },
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "poster_url": "https://via.placeholder.com/300x450?text=Interstellar",
+    "release_year": 2014
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "overview": "Batman faces the Joker, a criminal mastermind who plunges Gotham into anarchy and forces Batman closer to crossing the fine line between hero and vigilante.",
+    "poster_url": "https://via.placeholder.com/300x450?text=Dark+Knight",
+    "release_year": 2008
+  },
+  {
+    "id": 4,
+    "title": "The Matrix",
+    "overview": "A computer hacker learns about the true nature of his reality and his role in the war against its controllers.",
+    "poster_url": "https://via.placeholder.com/300x450?text=Matrix",
+    "release_year": 1999
+  },
+  {
+    "id": 5,
+    "title": "Parasite",
+    "overview": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+    "poster_url": "https://via.placeholder.com/300x450?text=Parasite",
+    "release_year": 2019
+  }
+]
+
